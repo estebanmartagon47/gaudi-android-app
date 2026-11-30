@@ -1,25 +1,66 @@
 <resources>
     <string name="app_name">GaudiApp</string>
-    <string name="navigation_drawer_open">Open navigation drawer</string>
-    <string name="navigation_drawer_close">Close navigation drawer</string>
-    <string name="nav_header_title">Android Studio</string>
-    <string name="nav_header_subtitle">android.studio@android.com</string>
-    <string name="nav_header_desc">Navigation header</string>
-    <string name="action_settings">Settings</string>
 
-    <string name="menu_transform">Transform</string>
-    <string name="menu_reflow">Reflow</string>
-    <string name="menu_slideshow">Slideshow</string>
-    <string name="menu_settings">Settings</string>
+    <!-- Opciones de los menús inferior y lateral (también son los títulos de la barra) -->
+    <string name="menu_vida">Vida</string>
+    <string name="menu_sagrada_familia">Sagrada Familia</string>
+    <string name="menu_otras_obras">Otras obras</string>
+    <string name="menu_legado">Legado</string>
 
-    <string name="lorem_ipsum_title">Lorem Ipsum"</string>
-    <string name="lorem_ipsum">Lorem Ipsum is simply placeholder text of the printing and
-        typesetting industry. Lorem Ipsum has been the industry\'s standard placeholder text ever
-        since the 1500s, when an unknown printer took a galley of type and scrambled it to make a
-        type specimen book"
-    </string>
-    <string name="fab_content_description">Represents a view to invoke an action</string>
-    <string name="image_view_item_transform_content_description">Represents an image view in the
-        item
-    </string>
+    <!-- Menú de opciones y sus notificaciones -->
+    <string name="menu_alta">Alta</string>
+    <string name="menu_baja">Baja</string>
+    <string name="menu_modificacion">Modificación</string>
+    <string name="mensaje_alta">Has elegido la opción Alta</string>
+    <string name="mensaje_baja">Has elegido la opción Baja</string>
+    <string name="mensaje_modificacion">Has elegido la opción Modificación</string>
+
+    <!-- Cabecera del menú lateral -->
+    <string name="nav_header_title">Antoni Gaudí</string>
+    <string name="nav_header_subtitle">Arquitecto · 1852-1926</string>
+    <string name="nav_header_desc">Silueta de la Sagrada Familia</string>
+    <string name="navigation_drawer_open">Abrir el menú</string>
+    <string name="navigation_drawer_close">Cerrar el menú</string>
+
+    <!-- Descripciones de las imágenes (accesibilidad) -->
+    <string name="desc_img_vida">Mesa de dibujo con un arco y un compás</string>
+    <string name="desc_img_sagrada_familia">Dibujo de la fachada de la Sagrada Familia</string>
+    <string name="desc_img_otras_obras">Casa modernista con tejado ondulado y trencadís</string>
+    <string name="desc_img_legado">Torres de la Sagrada Familia con una grúa</string>
+
+    <!-- Pantalla Vida -->
+    <string name="vida_titulo">Antoni Gaudí (1852-1926)</string>
+    <string name="vida_sub_infancia">Infancia en el Camp de Tarragona</string>
+    <string name="vida_txt_infancia">Antoni Gaudí i Cornet nació el 25 de junio de 1852, en Reus o en Riudoms según las fuentes. Era hijo de un calderero, y viendo trabajar el cobre en el taller familiar aprendió a pensar en tres dimensiones. De niño sufrió reumatismo, lo que le obligaba a descansar y le llevó a observar con calma la naturaleza, que sería su gran fuente de inspiración.</string>
+    <string name="vida_sub_estudios">Estudios universitarios</string>
+    <string name="vida_txt_estudios">En 1868 se trasladó a Barcelona y, tras unos cursos preparatorios en la universidad, ingresó en la Escuela Provincial de Arquitectura. Para pagarse los estudios trabajó como delineante con otros arquitectos, como Josep Fontserè en el Parque de la Ciudadela. Obtuvo el título en 1878 y, según la tradición, el director de la escuela, Elies Rogent, dijo que no sabía si habían dado el título a un loco o a un genio.</string>
+    <string name="vida_sub_juventud">Inquietudes en la juventud</string>
+    <string name="vida_txt_juventud">Con sus amigos de Reus Eduard Toda y Josep Ribera soñó con restaurar el monasterio de Poblet, entonces en ruinas. En Barcelona se interesó por la Renaixença, el arte gótico y las ideas de Viollet-le-Duc y John Ruskin. Su primer encargo público fueron las farolas de la plaza Real (1878), y ese mismo año conoció a Eusebi Güell, que sería su gran mecenas.</string>
+
+    <!-- Pantalla Sagrada Familia -->
+    <string name="sf_titulo">El templo de la Sagrada Familia</string>
+    <string name="sf_sub_origen">Un encargo inesperado</string>
+    <string name="sf_txt_origen">El templo lo promovió Josep Maria Bocabella, de la Asociación Espiritual de Devotos de San José, como templo expiatorio, es decir, construido con donativos. La primera piedra se colocó el 19 de marzo de 1882 con un proyecto neogótico de Francisco de Paula del Villar. Al año siguiente el encargo pasó a Gaudí, que tenía solo 31 años.</string>
+    <string name="sf_sub_proyecto">Un proyecto que lo cambió todo</string>
+    <string name="sf_txt_proyecto">Gaudí transformó por completo el diseño. Proyectó tres fachadas (Nacimiento, Pasión y Gloria) y dieciocho torres: doce de los apóstoles, cuatro de los evangelistas, una de la Virgen María y la más alta, dedicada a Jesucristo. En el interior ideó columnas que se ramifican como árboles y usó formas geométricas como el hiperboloide y el paraboloide para dejar pasar la luz.</string>
+    <string name="sf_sub_dedicacion">Dedicación total</string>
+    <string name="sf_txt_dedicacion">Desde 1914 dejó los demás encargos para dedicarse solo al templo, y en 1925 llegó a instalarse a vivir en el taller de la obra. Sabía que no vería el final y decía que su cliente no tenía prisa. En vida solo se terminó casi por completo la fachada del Nacimiento y una única torre, la de San Bernabé, acabada en 1925.</string>
+
+    <!-- Pantalla Otras obras -->
+    <string name="oo_titulo">Otras obras de Gaudí</string>
+    <string name="oo_sub_primeras">Primeras obras</string>
+    <string name="oo_txt_primeras">La Casa Vicens de Barcelona (1883-1888), llena de azulejos de colores, fue su primera casa importante. Por la misma época hizo El Capricho de Comillas, en Cantabria. Para Eusebi Güell construyó el Palacio Güell (1886-1890), y fuera de Cataluña levantó el Palacio Episcopal de Astorga y la Casa Botines de León.</string>
+    <string name="oo_sub_barcelona">Las grandes obras de Barcelona</string>
+    <string name="oo_txt_barcelona">El Park Güell (1900-1914) se pensó como una urbanización ajardinada y hoy es famoso por su banco ondulado cubierto de trencadís, un mosaico hecho con trozos de cerámica. En el paseo de Gracia reformó la Casa Batlló (1904-1906), cuyo tejado recuerda al lomo de un dragón, y construyó la Casa Milà o La Pedrera (1906-1912), sostenida por pilares y sin muros de carga.</string>
+    <string name="oo_sub_unesco">Patrimonio de la Humanidad</string>
+    <string name="oo_txt_unesco">En la cripta de la Colonia Güell, en Santa Coloma de Cervelló, ensayó con maquetas de cuerdas y pesos las formas que después usaría en la Sagrada Familia. Siete obras suyas son Patrimonio Mundial de la UNESCO: el Park Güell, el Palacio Güell y la Casa Milà desde 1984, y la Casa Vicens, la Casa Batlló, la cripta de la Colonia Güell y la fachada del Nacimiento con la cripta de la Sagrada Familia desde 2005.</string>
+
+    <!-- Pantalla Legado -->
+    <string name="lg_titulo">Legado: el templo tras su muerte</string>
+    <string name="lg_sub_muerte">La muerte de Gaudí</string>
+    <string name="lg_txt_muerte">El 7 de junio de 1926 un tranvía atropelló a Gaudí en la Gran Vía de Barcelona. Iba vestido de forma tan sencilla que lo tomaron por un mendigo y lo llevaron al Hospital de la Santa Creu, donde murió el 10 de junio. Está enterrado en la cripta de la Sagrada Familia.</string>
+    <string name="lg_sub_guerra">Guerra y reconstrucción</string>
+    <string name="lg_txt_guerra">En 1936, al comienzo de la Guerra Civil, se incendió el taller y se perdieron muchos planos y maquetas de yeso. Sus colaboradores reconstruyeron las maquetas con los fragmentos que quedaron y las obras continuaron. A partir de 1987 el escultor Josep Maria Subirachs realizó las esculturas de la fachada de la Pasión, y desde los años noventa se usa el diseño por ordenador para calcular las formas del templo.</string>
+    <string name="lg_sub_hoy">El templo hoy</string>
+    <string name="lg_txt_hoy">El papa Benedicto XVI consagró el templo como basílica el 7 de noviembre de 2010. En 2021 se encendió la estrella de la torre de la Virgen María y en 2025 el papa Francisco declaró venerable a Gaudí. El 20 de febrero de 2026, año del centenario de su muerte, se completó la cruz de la torre de Jesucristo: con 172,5 metros, la Sagrada Familia es ya la iglesia más alta del mundo. Ahora falta construir la fachada de la Gloria.</string>
 </resources>

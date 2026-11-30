@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Título de cada pantalla -->
+    <style name="Titulo">
+        <item name="android:textSize">24sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:fontFamily">serif</item>
+        <item name="android:textColor">@color/terracota</item>
+        <item name="android:layout_marginBottom">8dp</item>
+    </style>
+
+    <!-- Subtítulo de cada apartado -->
+    <style name="Subtitulo">
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/turquesa</item>
+        <item name="android:layout_marginTop">16dp</item>
+        <item name="android:layout_marginBottom">4dp</item>
+    </style>
+
+    <!-- Párrafos: texto JUSTIFICADO (justificationMode existe desde la API 26) -->
+    <style name="TextoJustificado">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/marron_oscuro</item>
+        <item name="android:lineSpacingExtra">4dp</item>
+        <item name="android:justificationMode">inter_word</item>
+    </style>
+
+    <!-- Ilustración vectorial de cabecera de cada pantalla -->
+    <style name="ImagenSeccion">
+        <item name="android:adjustViewBounds">true</item>
+        <item name="android:scaleType">fitCenter</item>
+        <item name="android:layout_marginBottom">16dp</item>
+    </style>
+
+    <!-- Textos de la cabecera del menú lateral -->
+    <style name="TituloCabecera">
+        <item name="android:textSize">20sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:fontFamily">serif</item>
+        <item name="android:textColor">@color/blanco</item>
+    </style>
+
+    <style name="SubtituloCabecera">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/blanco</item>
+    </style>
+</resources>
