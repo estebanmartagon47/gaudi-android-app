@@ -2,43 +2,33 @@
 <androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
-    android:id="@+id/coordinator_layout"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     tools:context=".MainActivity">
 
+    <!-- Barra superior. Con fitsSystemWindows su color llega por detrás de la barra de estado -->
     <com.google.android.material.appbar.AppBarLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:theme="@style/Theme.GaudiApp.AppBarOverlay">
+        android:background="@color/terracota"
+        android:fitsSystemWindows="true">
 
+        <!-- AppBarOverlay pone en blanco el icono ≡ y los tres puntos; PopupOverlay, el menú en claro -->
         <androidx.appcompat.widget.Toolbar
             android:id="@+id/toolbar"
             android:layout_width="match_parent"
             android:layout_height="?attr/actionBarSize"
-            android:background="?attr/colorPrimary"
-            app:popupTheme="@style/Theme.GaudiApp.PopupOverlay" />
-
+            android:background="@color/terracota"
+            android:theme="@style/Theme.GaudiApp.AppBarOverlay"
+            app:popupTheme="@style/Theme.GaudiApp.PopupOverlay"
+            app:titleTextColor="@color/blanco" />
     </com.google.android.material.appbar.AppBarLayout>
 
+    <!-- Contenido: el contenedor de fragmentos y, en vertical, el menú inferior -->
     <include
         android:id="@+id/content_main"
-        layout="@layout/content_main" />
-
-    <!-- This CoordinatorLayout is to dodge the BottomNavigationView when the Snackbar is shown -->
-    <androidx.coordinatorlayout.widget.CoordinatorLayout
+        layout="@layout/content_main"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        android:layout_marginBottom="56dp"
-        android:background="@android:color/transparent">
-
-        <com.google.android.material.floatingactionbutton.FloatingActionButton
-            android:id="@+id/fab"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_gravity="bottom|end"
-            android:layout_margin="@dimen/fab_margin"
-            android:contentDescription="@string/fab_content_description"
-            app:srcCompat="@android:drawable/ic_dialog_email" />
-    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+        app:layout_behavior="@string/appbar_scrolling_view_behavior" />
 </androidx.coordinatorlayout.widget.CoordinatorLayout>
