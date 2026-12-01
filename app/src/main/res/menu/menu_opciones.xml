@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <!-- showAsAction="never": las tres opciones van dentro del menú ⋮ -->
+    <item
+        android:id="@+id/mAlta"
+        android:title="@string/menu_alta"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/mBaja"
+        android:title="@string/menu_baja"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/mModificacion"
+        android:title="@string/menu_modificacion"
+        app:showAsAction="never" />
+</menu>

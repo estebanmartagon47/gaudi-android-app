@@ -5,20 +5,20 @@
 
     <group android:checkableBehavior="single">
         <item
-            android:id="@+id/nav_transform"
-            android:icon="@drawable/ic_camera_black_24dp"
-            android:title="@string/menu_transform" />
+            android:id="@+id/nav_vida"
+            android:icon="@drawable/ic_vida"
+            android:title="@string/menu_vida" />
         <item
-            android:id="@+id/nav_reflow"
-            android:icon="@drawable/ic_gallery_black_24dp"
-            android:title="@string/menu_reflow" />
+            android:id="@+id/nav_sagrada_familia"
+            android:icon="@drawable/ic_sagrada_familia"
+            android:title="@string/menu_sagrada_familia" />
         <item
-            android:id="@+id/nav_slideshow"
-            android:icon="@drawable/ic_slideshow_black_24dp"
-            android:title="@string/menu_slideshow" />
+            android:id="@+id/nav_otras_obras"
+            android:icon="@drawable/ic_otras_obras"
+            android:title="@string/menu_otras_obras" />
         <item
-            android:id="@+id/nav_settings"
-            android:icon="@drawable/ic_settings_black_24dp"
-            android:title="@string/menu_settings" />
+            android:id="@+id/nav_legado"
+            android:icon="@drawable/ic_legado"
+            android:title="@string/menu_legado" />
     </group>
 </menu>
