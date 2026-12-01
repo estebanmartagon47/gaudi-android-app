@@ -3,29 +3,29 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/mobile_navigation"
-    app:startDestination="@+id/nav_transform">
+    app:startDestination="@+id/nav_vida">
 
     <fragment
-        android:id="@+id/nav_transform"
-        android:name="com.esteban.gaudiapp.ui.transform.TransformFragment"
-        android:label="@string/menu_transform"
-        tools:layout="@layout/fragment_transform" />
+        android:id="@+id/nav_vida"
+        android:name="com.esteban.gaudiapp.VidaFragment"
+        android:label="@string/menu_vida"
+        tools:layout="@layout/fragment_vida" />
 
     <fragment
-        android:id="@+id/nav_reflow"
-        android:name="com.esteban.gaudiapp.ui.reflow.ReflowFragment"
-        android:label="@string/menu_reflow"
-        tools:layout="@layout/fragment_reflow" />
+        android:id="@+id/nav_sagrada_familia"
+        android:name="com.esteban.gaudiapp.SagradaFamiliaFragment"
+        android:label="@string/menu_sagrada_familia"
+        tools:layout="@layout/fragment_sagrada_familia" />
 
     <fragment
-        android:id="@+id/nav_slideshow"
-        android:name="com.esteban.gaudiapp.ui.slideshow.SlideshowFragment"
-        android:label="@string/menu_slideshow"
-        tools:layout="@layout/fragment_slideshow" />
+        android:id="@+id/nav_otras_obras"
+        android:name="com.esteban.gaudiapp.OtrasObrasFragment"
+        android:label="@string/menu_otras_obras"
+        tools:layout="@layout/fragment_otras_obras" />
 
     <fragment
-        android:id="@+id/nav_settings"
-        android:name="com.esteban.gaudiapp.ui.settings.SettingsFragment"
-        android:label="@string/menu_settings"
-        tools:layout="@layout/fragment_settings" />
+        android:id="@+id/nav_legado"
+        android:name="com.esteban.gaudiapp.LegadoFragment"
+        android:label="@string/menu_legado"
+        tools:layout="@layout/fragment_legado" />
 </navigation>

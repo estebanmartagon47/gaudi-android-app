@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".VidaFragment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <ImageView
+            style="@style/ImagenSeccion"
+            android:layout_width="match_parent"
+            android:layout_height="180dp"
+            android:contentDescription="@string/desc_img_vida"
+            android:src="@drawable/img_vida" />
+
+        <TextView
+            style="@style/Titulo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/vida_titulo" />
+
+        <TextView
+            style="@style/Subtitulo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/vida_sub_infancia" />
+
+        <TextView
+            style="@style/TextoJustificado"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/vida_txt_infancia" />
+
+        <TextView
+            style="@style/Subtitulo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/vida_sub_estudios" />
+
+        <TextView
+            style="@style/TextoJustificado"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/vida_txt_estudios" />
+
+        <TextView
+            style="@style/Subtitulo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/vida_sub_juventud" />
+
+        <TextView
+            style="@style/TextoJustificado"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/vida_txt_juventud" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".SagradaFamiliaFragment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <ImageView
+            style="@style/ImagenSeccion"
+            android:layout_width="match_parent"
+            android:layout_height="180dp"
+            android:contentDescription="@string/desc_img_sagrada_familia"
+            android:src="@drawable/img_sagrada_familia" />
+
+        <TextView
+            style="@style/Titulo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/sf_titulo" />
+
+        <TextView
+            style="@style/Subtitulo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/sf_sub_origen" />
+
+        <TextView
+            style="@style/TextoJustificado"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/sf_txt_origen" />
+
+        <TextView
+            style="@style/Subtitulo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/sf_sub_proyecto" />
+
+        <TextView
+            style="@style/TextoJustificado"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/sf_txt_proyecto" />
+
+        <TextView
+            style="@style/Subtitulo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/sf_sub_dedicacion" />
+
+        <TextView
+            style="@style/TextoJustificado"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/sf_txt_dedicacion" />
+    </LinearLayout>
+</ScrollView>

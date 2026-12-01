@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".LegadoFragment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <ImageView
+            style="@style/ImagenSeccion"
+            android:layout_width="match_parent"
+            android:layout_height="180dp"
+            android:contentDescription="@string/desc_img_legado"
+            android:src="@drawable/img_legado" />
+
+        <TextView
+            style="@style/Titulo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/lg_titulo" />
+
+        <TextView
+            style="@style/Subtitulo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/lg_sub_muerte" />
+
+        <TextView
+            style="@style/TextoJustificado"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/lg_txt_muerte" />
+
+        <TextView
+            style="@style/Subtitulo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/lg_sub_guerra" />
+
+        <TextView
+            style="@style/TextoJustificado"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/lg_txt_guerra" />
+
+        <TextView
+            style="@style/Subtitulo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/lg_sub_hoy" />
+
+        <TextView
+            style="@style/TextoJustificado"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/lg_txt_hoy" />
+    </LinearLayout>
+</ScrollView>
